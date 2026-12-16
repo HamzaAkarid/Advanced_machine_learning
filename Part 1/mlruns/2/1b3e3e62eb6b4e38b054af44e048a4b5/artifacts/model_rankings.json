@@ -1,0 +1,1 @@
+{"columns":["RMSE (lowest first)","MAE (lowest first)","R\u00b2 (highest first)"],"data":[["elasticnet","elasticnet","elasticnet"],["ridge","ridge","ridge"],["lasso","lasso","lasso"],["linear_regression","linear_regression","linear_regression"],["pca_ridge","pca_ridge","pca_ridge"],["pca_linear_regression","pca_linear_regression","pca_linear_regression"]]}
