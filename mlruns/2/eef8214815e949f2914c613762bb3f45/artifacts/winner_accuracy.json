@@ -1,1 +1,0 @@
-{"columns":["Model","Winner accuracy"],"data":[["linear_regression",0.6621939201],["lasso",0.6621939201],["ridge",0.6620423016],["elasticnet",0.6619664923],["pca_linear_regression",0.6618148738],["pca_ridge",0.6618148738]]}
