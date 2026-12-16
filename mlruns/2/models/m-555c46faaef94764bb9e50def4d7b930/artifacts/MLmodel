@@ -1,0 +1,23 @@
+artifact_path: file:e:/Learn AI/Advanced machine learning final project/mlruns/2/models/m-555c46faaef94764bb9e50def4d7b930/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.14.7
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types: null
+mlflow_version: 3.18.1
+model_id: m-555c46faaef94764bb9e50def4d7b930
+model_size_bytes: 25261
+model_uuid: m-555c46faaef94764bb9e50def4d7b930
+prompts: null
+run_id: ebbda6384d8443c6bc654d4edd16fdd9
+utc_time_created: '2026-12-16 17:49:08.200716'
