@@ -1,0 +1,9 @@
+artifact_location: file:///c:/Users/adria/OneDrive/UiO/H26%20ECE/Advanced%20machine%20learning/Final%20project/mlruns/454614450307907879
+creation_time: 1797411160263
+effective_trace_archival_retention: null
+experiment_id: '454614450307907879'
+last_update_time: 1797411160263
+lifecycle_stage: active
+name: Part2_MallCustomers_Clustering
+trace_location: null
+workspace: default

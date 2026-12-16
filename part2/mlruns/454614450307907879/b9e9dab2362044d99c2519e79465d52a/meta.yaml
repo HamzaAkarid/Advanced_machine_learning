@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/adria/OneDrive/UiO/H26%20ECE/Advanced%20machine%20learning/Final%20project/mlruns/454614450307907879/b9e9dab2362044d99c2519e79465d52a/artifacts
+end_time: 1797411163334
+entry_point_name: ''
+experiment_id: '454614450307907879'
+lifecycle_stage: active
+run_id: b9e9dab2362044d99c2519e79465d52a
+run_name: 01_kmeans_choose_k
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797411161355
+status: 3
+tags: []
+user_id: adria

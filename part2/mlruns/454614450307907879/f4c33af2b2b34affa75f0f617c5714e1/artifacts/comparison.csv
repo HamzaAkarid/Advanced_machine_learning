@@ -1,0 +1,4 @@
+method,parameters,n_clusters,silhouette,noise_share,assignment
+K-Means,k = 6,6,0.427,0.0,hard
+GMM,"5 components, full covariance",5,0.406,0.0,soft (probabilities)
+DBSCAN,"eps = 0.6, min_samples = 6",5,0.194,0.17,hard + noise
