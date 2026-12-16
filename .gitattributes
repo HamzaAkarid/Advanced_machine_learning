@@ -2,3 +2,4 @@
 *.joblib filter=lfs diff=lfs merge=lfs -text
 nba.sqlite filter=lfs diff=lfs merge=lfs -text
 Part[[:space:]]1/nba.sqlite filter=lfs diff=lfs merge=lfs -text
+Part[[:space:]]1/nba.sqlite filter=lfs diff=lfs merge=lfs -text
