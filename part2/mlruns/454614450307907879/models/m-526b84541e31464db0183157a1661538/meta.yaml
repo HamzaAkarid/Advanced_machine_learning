@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/adria/OneDrive/UiO/H26%20ECE/Advanced%20machine%20learning/Final%20project/mlruns/454614450307907879/models/m-526b84541e31464db0183157a1661538/artifacts
+creation_timestamp: 1797411188120
+experiment_id: '454614450307907879'
+last_updated_timestamp: 1797411194870
+model_id: m-526b84541e31464db0183157a1661538
+model_type: null
+name: model
+source_run_id: a398f2b7c6254e629619c68220b75124
+status: 2
+status_message: null

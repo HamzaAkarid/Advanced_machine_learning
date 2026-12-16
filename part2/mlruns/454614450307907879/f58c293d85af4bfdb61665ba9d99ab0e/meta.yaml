@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/adria/OneDrive/UiO/H26%20ECE/Advanced%20machine%20learning/Final%20project/mlruns/454614450307907879/f58c293d85af4bfdb61665ba9d99ab0e/artifacts
+end_time: 1797411166392
+entry_point_name: ''
+experiment_id: '454614450307907879'
+lifecycle_stage: active
+run_id: f58c293d85af4bfdb61665ba9d99ab0e
+run_name: 03_dbscan_choose_eps_min_samples
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797411165491
+status: 3
+tags: []
+user_id: adria

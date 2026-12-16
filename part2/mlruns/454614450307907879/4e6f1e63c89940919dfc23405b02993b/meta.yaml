@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/adria/OneDrive/UiO/H26%20ECE/Advanced%20machine%20learning/Final%20project/mlruns/454614450307907879/4e6f1e63c89940919dfc23405b02993b/artifacts
+end_time: 1797411203519
+entry_point_name: ''
+experiment_id: '454614450307907879'
+lifecycle_stage: active
+run_id: 4e6f1e63c89940919dfc23405b02993b
+run_name: 05_final_gmm
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797411180812
+status: 3
+tags: []
+user_id: adria

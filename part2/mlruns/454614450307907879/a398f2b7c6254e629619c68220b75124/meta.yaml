@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/adria/OneDrive/UiO/H26%20ECE/Advanced%20machine%20learning/Final%20project/mlruns/454614450307907879/a398f2b7c6254e629619c68220b75124/artifacts
+end_time: 1797411203839
+entry_point_name: ''
+experiment_id: '454614450307907879'
+lifecycle_stage: active
+run_id: a398f2b7c6254e629619c68220b75124
+run_name: 06_final_dbscan
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797411187957
+status: 3
+tags: []
+user_id: adria

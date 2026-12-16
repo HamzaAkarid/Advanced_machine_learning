@@ -1,0 +1,15 @@
+artifact_path: file:///c:/Users/adria/OneDrive/UiO/H26%20ECE/Advanced%20machine%20learning/Final%20project/mlruns/454614450307907879/models/m-526b84541e31464db0183157a1661538/artifacts
+flavors:
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types: null
+mlflow_version: 3.18.1
+model_id: m-526b84541e31464db0183157a1661538
+model_size_bytes: 12063
+model_uuid: m-526b84541e31464db0183157a1661538
+prompts: null
+run_id: a398f2b7c6254e629619c68220b75124
+utc_time_created: '2026-12-16 08:53:08.204843'
